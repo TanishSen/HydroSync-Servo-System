@@ -14,7 +14,10 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.tanishsen.tiptip"
+      "bundleIdentifier": "com.tanishsen.tiptip",
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "HydroSync connects to the servo's Bluetooth module."
+      }
     },
     "android": {
       "adaptiveIcon": {
